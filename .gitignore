@@ -1,0 +1,8 @@
+*.pt
+__pycache__/
+*.pyc
+checkpoints/
+.ipynb_checkpoints/
+runs/
+*.log
+*.out
